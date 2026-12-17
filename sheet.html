@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حرف · HARF — صفيحة</title>
+<meta name="description" content="صفيحة محرف من دفتر عيّنات حرف: سلّم أحجام، نص متصل، أرقام، تشكيل، وأوزان.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/harf.css">
+</head>
+<body>
+
+<header class="rh">
+  <a class="mark" href="index.html" aria-label="حرف HARF">
+    <b>حرف</b><span>HARF</span>
+  </a>
+  <nav>
+    <a href="index.html#setting" data-i18n="nav.setting">غرفة الضبط</a>
+    <a href="index.html#fihrist" data-i18n="nav.index">الفهرس</a>
+    <a href="index.html#colophon" data-i18n="nav.colophon">الكولوفون</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="switch language">EN</button>
+</header>
+
+<main class="wrap">
+
+  <div class="plate-head">
+    <div class="plate-nav">
+      <a href="index.html" id="backLink" data-i18n="sheet.back">إلى الفهرس</a>
+      <span id="plateIndex" class="lats"></span>
+    </div>
+    <h1 class="plate-name" id="pname"></h1>
+    <p class="plate-latin" id="platin" dir="ltr"></p>
+    <div class="plate-facts" id="pfacts"></div>
+  </div>
+
+  <section class="block">
+    <h3 data-i18n="sheet.yourLine">سطرُك أنت</h3>
+    <p class="your-line" id="yourLine"></p>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.ladder">سلّم الأحجام</h3>
+    <div id="ladder"></div>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.text">نصٌّ متّصل</h3>
+    <p class="run-text" id="runText"></p>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.numerals">الأرقام</h3>
+    <p class="numerals-line" id="nums"></p>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.mixed">العربية واللاتينية</h3>
+    <p class="mixed" id="mixed"></p>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.marks">التشكيل</h3>
+    <p class="marks" id="marks"></p>
+  </section>
+
+  <section class="block">
+    <h3 data-i18n="sheet.weightsBlock">الأوزان</h3>
+    <div id="wrows"></div>
+  </section>
+
+  <div class="plate-foot">
+    <a href="#" id="prev">—</a>
+    <a href="#" id="next">—</a>
+  </div>
+
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/sheet.js"></script>
+</body>
+</html>

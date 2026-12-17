@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حرف · HARF — دار حروف عربية</title>
+<meta name="description" content="حرف: دفتر عيّنات لمحارف عربية حقيقية، مفتوحة الترخيص. اكتب سطرًا واحدًا فيُضبط على المحارف كلها.">
+<link rel="preload" href="assets/fonts/aref-ruqaa-arabic-35cc62ea9b.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/amiri-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/harf.css">
+</head>
+<body>
+
+<header class="rh">
+  <a class="mark" href="index.html" aria-label="حرف HARF">
+    <b>حرف</b><span>HARF</span>
+  </a>
+  <nav>
+    <a href="#setting" data-i18n="nav.setting">غرفة الضبط</a>
+    <a href="#fihrist" data-i18n="nav.index">الفهرس</a>
+    <a href="#colophon" data-i18n="nav.colophon">الكولوفون</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="switch language">EN</button>
+</header>
+
+<main class="wrap">
+
+  <section class="cover">
+    <div class="slip">
+      <span data-i18n="cover.slipLeft">دفتر عيّنات · صفيحة الغلاف</span>
+      <span class="lats" dir="ltr">HARF · 2026</span>
+    </div>
+    <div class="cover-main">
+      <div class="word-block">
+        <h1 class="cover-word">حرف</h1>
+        <p class="cover-line" data-i18n="cover.line">اثنا عشرَ محرفًا عربيًا مفتوحَ الترخيص، مع أسمائها ومصمّميها ورخصها.</p>
+      </div>
+      <aside class="contents">
+        <p class="c-label" data-i18n="cover.k3">المحارف</p>
+        <ol id="coverContents"></ol>
+      </aside>
+    </div>
+    <div class="cover-facts">
+      <div class="kv"><span class="k" data-i18n="cover.k1">الغلاف</span><span class="v" id="coverCredit">—</span></div>
+      <div class="kv"><span class="k" data-i18n="cover.k2">المكان</span><span class="v" data-i18n="cover.meta">الرياض · ٢٠٢٦ · نسخة عرض</span></div>
+      <div class="kv"><span class="k" data-i18n="cover.k4">العدد</span><span class="v" id="coverCount">—</span></div>
+    </div>
+  </section>
+
+  <section id="setting">
+    <div class="sec-head">
+      <h2 data-i18n="setting.title">غرفةُ الضبط</h2>
+      <p class="sub" data-i18n="setting.sub">اكتب سطرًا واحدًا. يُضبط على المحارف الاثني عشر كلها، بالحجم والوزن الذي تختاره.</p>
+    </div>
+
+    <div class="console">
+      <label class="field" for="line">
+        <span class="lbl" data-i18n="setting.line">السطر</span>
+        <input id="line" dir="rtl" lang="ar" autocomplete="off" spellcheck="false" maxlength="90" placeholder="اكتب هنا">
+      </label>
+      <div class="controls">
+        <div class="ctl size">
+          <span class="lbl" data-i18n="setting.size">الحجم</span>
+          <div class="size-row">
+            <input type="range" id="size" min="18" max="132" step="1" value="54" aria-label="size">
+            <output id="sizeOut" for="size">٥٤</output>
+          </div>
+        </div>
+        <div class="ctl">
+          <span class="lbl" data-i18n="setting.weight">الوزن</span>
+          <div class="seg" id="weight" role="group" aria-label="weight"></div>
+        </div>
+        <div class="ctl">
+          <span class="lbl" data-i18n="setting.digits">الأرقام</span>
+          <div class="seg digits" id="digits" role="group" aria-label="numerals"></div>
+        </div>
+        <button class="tog" id="ruler" type="button" aria-pressed="false" data-i18n="setting.ruler">المسطرة</button>
+        <button class="tog" id="shuffle" type="button" data-i18n="setting.shuffle">سطرٌ آخر</button>
+      </div>
+    </div>
+
+    <div class="specimens" id="specimens" aria-live="polite"></div>
+  </section>
+
+  <section id="fihrist">
+    <div class="sec-head">
+      <h2 data-i18n="index.title">الفهرس</h2>
+      <p class="sub" data-i18n="index.sub">بالاستعمال، ثم بالوزن. كلُّ اسمٍ مكتوبٌ بمحرفه.</p>
+    </div>
+    <div class="filters">
+      <div class="filter-row">
+        <span class="lbl" data-i18n="index.use">الاستعمال</span>
+        <div class="seg" id="useFilter" role="group"></div>
+      </div>
+      <div class="filter-row">
+        <span class="lbl" data-i18n="index.weight">الوزن</span>
+        <div class="seg" id="weightFilter" role="group"></div>
+      </div>
+    </div>
+    <ol class="faces" id="faces"></ol>
+  </section>
+
+  <section id="colophon" class="colophon">
+    <h2 data-i18n="colophon.title">الكولوفون</h2>
+    <div class="colophon-grid">
+      <div>
+        <p class="demo" data-i18n="colophon.demo">هذا موقع عرض. دار «حرف» ليست دارًا حقيقية، وبيانات التواصل والترخيص هنا تجريبية.</p>
+        <p data-i18n="colophon.contact">للتواصل (تجريبي): hello@harf.example · الرياض</p>
+      </div>
+      <div>
+        <p data-i18n="colophon.real">المحارف نفسها حقيقية ومفتوحة الترخيص: لكلٍّ منها اسمُ مصمّمه ورخصتُه في صفيحته، ومصدرُها Google Fonts.</p>
+        <p><a href="assets/licenses/OFL-1.1.txt" data-i18n="colophon.licenceLink">نصُّ رخصة OFL ١.١</a></p>
+      </div>
+      <div>
+        <p data-i18n="colophon.set">ضُبطت هذه الصفحة بمحرف أميري للنص، وبلكس سانس عربي للواجهة، وكلُّ اسمِ محرفٍ مكتوبٌ بمحرفه.</p>
+        <p data-i18n="colophon.built">بُني هذا الموقع بلا إطار عمل، وبلا صورة واحدة. الحرفُ هو الصورة.</p>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="lats" dir="ltr">HARF · ARABIC TYPE FOUNDRY</span>
+      <span class="lats" dir="ltr">SPECIMEN BOOK · DEMO</span>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
